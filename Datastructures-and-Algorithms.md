@@ -18,3 +18,15 @@
 
 # Array <br>
 https://www.geeksforgeeks.org/introduction-to-arrays/
+
+# Linked List <br>
+https://www.geeksforgeeks.org/linked-list-set-1-introduction/
+* Singly Linked List
+* Circular Linked List
+* Doubly Linked List
+
+# Stack <br>
+https://www.geeksforgeeks.org/stack-data-structure-introduction-program/
+
+#Queue
+https://www.geeksforgeeks.org/queue-set-1introduction-and-array-implementation/
