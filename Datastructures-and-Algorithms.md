@@ -28,5 +28,5 @@ https://www.geeksforgeeks.org/linked-list-set-1-introduction/
 # Stack <br>
 https://www.geeksforgeeks.org/stack-data-structure-introduction-program/
 
-#Queue
+#Queue <br>
 https://www.geeksforgeeks.org/queue-set-1introduction-and-array-implementation/
