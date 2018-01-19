@@ -30,3 +30,6 @@ https://www.geeksforgeeks.org/stack-data-structure-introduction-program/
 
 # Queue <br>
 https://www.geeksforgeeks.org/queue-set-1introduction-and-array-implementation/
+
+# Binary Tree <br>
+https://www.geeksforgeeks.org/binary-tree-set-1-introduction/
