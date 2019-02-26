@@ -25,3 +25,5 @@ The following HTTP methods are most commonly used in a REST based architecture.
 
 * Web services based on REST Architecture are known as RESTful Web Services. These web services use HTTP methods to implement the concept of REST architecture. A RESTful web service usually defines a URI (Uniform Resource Identifier), which is a service that provides resource representation such as JSON and a set of HTTP Methods.
 
+# Difference between Comparable and Comparator?
+* https://www.youtube.com/watch?v=oAp4GYprVHM
